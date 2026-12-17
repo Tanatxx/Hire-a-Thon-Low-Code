@@ -34,7 +34,7 @@ It covers the two core modules in the brief:
 ### Run with the included database dump
 
 ```bash
-git clone <this-repo-url>
+git clone https://github.com/Tanatxx/Hire-a-Thon-Low-Code
 cd <repo-folder>
 cp .env.example .env          # fill in DB_DATABASE, DB_USER, DB_PASSWORD
 
